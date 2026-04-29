@@ -1,0 +1,13 @@
+env: "dev"
+storage: "storage/storage.db"
+
+http_server:
+  address: "localhost:8080"
+
+database:
+  host: "localhost"
+  port: "5432"
+  user: "postgres"
+  password: "secret"
+  dbname: "mydb"
+  sslmode: "disable"
